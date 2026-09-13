@@ -1,0 +1,13 @@
+{
+    "required_modules_remove": [],
+    "required_modules_install": [
+        "includes/modules/notifications/n_password_forgotten.php"
+    ],
+    "optional_modules_install": [],
+    "optional_files_delete": [],
+    "required_files_delete": [
+        "admin/includes/classes/table.php"
+    ],
+    "required_folders_delete": [
+    ]
+}
