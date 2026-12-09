@@ -63,5 +63,5 @@
     Form::reset_session_token();
   }
 
-// set SID once, even if empty
-  $SID = (! empty(session_id()) ? session_name() . '=' . session_id() : '');
+// set SID once, even if empty (PATCH 1.1.0.7)
+  $SID = (! isset($_COOKIE[session_name()]) ? session_name() . '=' . session_id() : '');
